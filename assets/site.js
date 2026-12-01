@@ -131,7 +131,7 @@
       $("[data-was]", box).textContent = juta(base);
       $("[data-off]", box).textContent = "Hemat " + off + "%";
       $("[data-now]", box).textContent = juta(mo);
-      $("[data-bill]", box).textContent = months === 1 ? "ditagih bulanan, dapat dihentikan kapan saja" : "ditagih " + juta(mo * months) + " per " + months + " bulan";
+      $("[data-bill]", box).textContent = months === 1 ? "dibayar bulanan, dapat dihentikan kapan saja" : "total " + juta(mo * months) + " untuk " + months + " bulan";
     });
     $$("[data-buy]").forEach(function (a) { a.href = "beli.html#" + a.dataset.buy + "-" + months; });
   }

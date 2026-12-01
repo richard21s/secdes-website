@@ -81,7 +81,7 @@
     return { html: esc(t.why) + productCard(t.slug), chips: ["Tanya harga dan uji coba", "Ada masalah lain"] };
   }
   function infoReply(kind) {
-    if (kind === "price") return { html: "Setiap produk dibeli terpisah dan ditagih per bulan. Langganan 6 bulan hemat 10%, langganan 12 bulan hemat 20%. HandleDesk dapat dicoba gratis 30 hari melalui Akun Jebakan, dan kelima produk tersedia untuk demo. <a href=\"produk.html#harga\">Lihat seluruh harga</a>.", chips: ["Ada masalah lain"] };
+    if (kind === "price") return { html: "Setiap produk dibeli terpisah dan dibayar per bulan. Langganan 6 bulan hemat 10%, langganan 12 bulan hemat 20%. HandleDesk dapat dicoba gratis 30 hari melalui Akun Jebakan, dan kelima produk tersedia untuk demo. <a href=\"produk.html#harga\">Lihat seluruh harga</a>.", chips: ["Ada masalah lain"] };
     if (kind === "trial") return { html: "Uji coba gratis 30 hari tersedia untuk HandleDesk melalui Akun Jebakan: tanpa kartu kredit dan tanpa perubahan pada sistem inti. <a href=\"kontak.html#uji-coba\">Ajukan uji coba</a>.", chips: ["Ada masalah lain"] };
     if (kind === "demo") return { html: "Demo tersedia untuk kelima produk. Tim kami memperagakan produk dengan skenario organisasi Anda. <a href=\"kontak.html?demo=HandleDesk#uji-coba\">Jadwalkan demo</a>.", chips: ["Ada masalah lain"] };
     if (kind === "contact") return { html: "Tim penjualan dapat dihubungi melalui halaman <a href=\"kontak.html\">Kontak</a>. Kami merespons pada hari kerja yang sama.", chips: ["Ada masalah lain"] };
