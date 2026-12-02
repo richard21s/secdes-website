@@ -79,6 +79,8 @@ svg.ic.sm { width: 1.05em; height: 1.05em; }
 .page { --tone: var(--brand); --tone-text: color-mix(in srgb, var(--tone) var(--tone-amt), var(--tone-mix)); --tone-soft: color-mix(in srgb, var(--tone) 11%, var(--paper));
   position: relative; width: var(--pw); aspect-ratio: 1 / 1.414; container-type: inline-size; overflow: hidden;
   background: var(--paper); color: var(--ink); box-shadow: var(--page-shadow); font-size: 2.75cqw; line-height: 1.5; }
+/* cqw on .page itself resolves against the book, not the page: set the base size on its children */
+.page > * { font-size: 2.75cqw; }
 .page.l { grid-column: 1; border-radius: 6px 0 0 6px; }
 .page.r { grid-column: 2; border-radius: 0 6px 6px 0; }
 .book.single .page { grid-column: 1; border-radius: 6px; }
@@ -256,7 +258,7 @@ svg.ic.sm { width: 1.05em; height: 1.05em; }
 .contact li { display: flex; gap: 3cqw; align-items: center; }
 .contact svg { font-size: 4.4cqw; color: var(--brand-ink); }
 .contact small { display: block; font-size: 2.2cqw; color: var(--ink-3); }
-.contact b { font-size: 3cqw; user-select: all; }
+.contact b { display: block; font-size: 3cqw; line-height: 1.35; user-select: all; }
 .faq { display: grid; }
 .faq div { padding: 1.8cqw 0; border-bottom: 1px solid var(--line); }
 .faq div:first-child { border-top: 1px solid var(--line); }
